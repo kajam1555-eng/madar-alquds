@@ -2,34 +2,21 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مدار</title>
 <meta name="description" content="مدار — مدرستك في مدار واحد">
-<meta name="theme-color" content="#0b3f40">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="مدار">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="application-name" content="مدار">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icons/favicon.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<style>
-html,body{margin:0;height:100%;background:#0b3f40;overflow:hidden}
-iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff}
-#ld{position:fixed;inset:0;z-index:2;background:#0b3f40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#f3e6c8;font:600 18px system-ui,sans-serif;transition:opacity .4s}
-#ld img{width:110px;height:110px;border-radius:24px}
-</style>
+<link rel="canonical" href="https://almadar-app.github.io/alquds/">
+<meta http-equiv="refresh" content="0; url=https://almadar-app.github.io/alquds/">
+<script>
+(function(){
+  var u='https://almadar-app.github.io/alquds/'+location.search+location.hash;
+  try{if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister()})})}}catch(e){}
+  location.replace(u);
+})();
+</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b3f40;color:#fff;font-family:Tahoma,sans-serif;text-align:center}a{color:#f0c977}</style>
 </head>
 <body>
-<div id="ld"><img src="icons/icon-512.png" alt="">مدار — جارٍ التحميل…</div>
-<iframe id="app" title="مدار" allow="clipboard-write; clipboard-read; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe>
-<script>
-const APP_URL='https://script.google.com/macros/s/AKfycbymmQfPNGLWKPnrUe0wgovEI9cUEjeVPFs3q4ngPzPlRqKvylwW3SGgM-YIaxSIGN5nfQ/exec';
-const f=document.getElementById('app');
-f.addEventListener('load',()=>{const l=document.getElementById('ld');l.style.opacity=0;setTimeout(()=>l.remove(),400)});
-f.src=APP_URL+location.search;
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-</script>
+<p>جارٍ فتح «مدار»…<br><a href="https://almadar-app.github.io/alquds/">اضغط هنا إن لم يُفتح تلقائيًا</a></p>
 </body>
 </html>
